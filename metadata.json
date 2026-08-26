@@ -1,0 +1,6 @@
+{
+  "name": "GraphDB Cloud Benchmark Suite",
+  "description": "Rigorous, reproducible cloud graph database benchmark harness comparing CognoDB Cloud with Neo4j AuraDB, Memgraph Cloud, FalkorDB, and Amazon Neptune with fairness parity, latency percentiles, and exportable report.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
